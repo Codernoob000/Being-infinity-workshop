@@ -1,3 +1,28 @@
-h1{
-    color:rgb(231, 105, 27)
+#user_card{
+    width: 400px;
+    height: 600px;
+    background-color: #ffffff;
+    border-color: #151414;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+#user_card img{
+    width: 100%;
+    }
+
+#user_card button{
+    width: 150px;
+    height: 30px;
+    background-color: #e9e2e2;
+    border-color: #151414;
+    border-style: solid;
+    border-radius: 10px;
+    padding: 5px;
 }
